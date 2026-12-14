@@ -21,4 +21,4 @@ I use GitHub to **build and share small applications, and to learn in public**.
 - [portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0): my portfolio site
 
 ## Connect with me
-[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app) · [Search Product Prototype (built in v0 by Vercel)] (https://ai-devhub-search-convos.vercel.app/)
