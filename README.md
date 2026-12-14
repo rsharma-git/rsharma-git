@@ -1,10 +1,10 @@
 # Hello, GitHub! 👋
 
-I'm **Rahul Sharma**, a Product Manager for **AI-enabled Platforms, Developer Experiences & Conversational Search**.
+I'm **Rahul Sharma**, a Product Manager for **AI-enabled Platforms, Developer Tools, Experiences & Conversational Search**.
 
 ## About me
 - 🌎 Based in the **SF Bay Area**
-- 💼 Focused on **AI-enabled Platforms & Developer Experiences**
+- 💼 Focused on **AI-enabled Platforms, Developer Tools, Experiences & Conversational Search**
 - 🤖 **Exploring PM opportunities** as I conclude a career break after nearly a decade as a PM
 - 🚀 Favorite product: **YouTube Music**
 
