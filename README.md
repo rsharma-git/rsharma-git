@@ -1,10 +1,6 @@
 # Hello, GitHub! 👋
 
-I'm **Rahul Sharma**, a Product Manager for **AI-enabled Platforms & Developer Experiences**.
-
-I've spent nearly a decade building internal developer platforms (code scanning,
-release readiness, governance, developer portals) used by thousands of engineers,
-and I now prototype with AI tools to test product ideas quickly.
+I'm **Rahul Sharma**, a Product Manager for **AI-enabled Platforms, Developer Experiences & Conversational Search**.
 
 ## About me
 - 🌎 Based in the **SF Bay Area**
