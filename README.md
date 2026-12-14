@@ -16,9 +16,9 @@ and I now prototype with AI tools to test product ideas quickly.
 I use GitHub to **build and share small applications, and to learn in public**.
 
 ## Start here
-- [job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse): job search app (in progress)
-- [search-prototype-by-v0](https://github.com/rsharma-git/search-prototype-by-v0): search UX prototype built with v0
-- [portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0): my portfolio site
+- [search-prototype-by-v0](https://github.com/rsharma-git/search-prototype-by-v0): A Conversational Search UX Prototype (built with v0 by Vercel) - **Live Link** [Here](https://ai-devhub-search-convos.vercel.app/)
+- [portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0): My Portfolio Site (built with v0 by Vercel)
+- [job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse): A Job Search app (In Progress - built with Muse by Meta))
 
 ## Connect with me
-[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app) · [A Conversational Search Product Prototype (built in v0 by Vercel)](https://ai-devhub-search-convos.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app)
