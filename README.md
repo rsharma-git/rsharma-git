@@ -6,7 +6,7 @@ I've spent nearly a decade building internal developer platforms (code scanning,
 release readiness, governance, developer portals) used by thousands of engineers,
 and I now prototype with AI tools to test product ideas quickly.
 
-## About Me
+## About me
 - 🌎 Based in the **SF Bay Area**
 - 💼 Focused on **AI-enabled Platforms & Developer Experiences**
 - 🤖 **Exploring PM opportunities** as I conclude a career break after nearly a decade as a PM
