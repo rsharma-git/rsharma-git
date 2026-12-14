@@ -18,7 +18,7 @@ I use GitHub to **build and share small applications, and to learn in public**.
 ## Start here
 - [search-prototype-by-v0](https://github.com/rsharma-git/search-prototype-by-v0): A Conversational Search UX Prototype (built with v0 by Vercel) - **Live Link** [Here](https://ai-devhub-search-convos.vercel.app/)
 - [portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0): My Portfolio Site (built with v0 by Vercel)
-- [job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse): A Job Search app (In Progress - built with Muse by Meta))
+- [job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse): A Job Search app (In Progress - built with Muse by Meta)
 
 ## Connect with me
 [LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app)
