@@ -1,20 +1,20 @@
-# Hello, GitHub! 👋
+# Hi, I'm Rahul Sharma 👋
 
-I'm **Rahul Sharma**, a Product Manager for **AI-enabled Platforms, Developer Tools, Experiences & Conversational Search**.
+**Product Manager | AI-enabled Platforms, Developer Productivity & Conversational Search**
 
 ## About me
 - 🌎 Based in the **SF Bay Area**
-- 💼 Focused on **AI-enabled Platforms, Developer Tools, Experiences & Conversational Search**
-- 🤖 **Exploring PM opportunities** as I conclude a career break after nearly a decade as a PM
+- 💼 Focused on **AI-enabled Platforms, Developer Experience (DevEx), and Multi-RAG Search**
+- 🤖 **Exploring PM opportunities** as I conclude a planned career break after 10+ years as a PM
 - 🚀 Favorite product: **YouTube Music**
 
 ## My Goal
-I use GitHub to **build and share small applications, and to learn in public**.
+I use GitHub to **prototype AI-native developer tools, agentic workflows, and search experiences in public**.
 
-## Start Here
-- [search-prototype-by-v0](https://github.com/rsharma-git/search-prototype-by-v0): A Conversational Search UX Prototype (built with v0 by Vercel) - **Live Link** [Here](https://ai-devhub-search-convos.vercel.app/)
-- [portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0): My Portfolio Site (built with v0 by Vercel)
-- [job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse): A Job Search app (In Progress - built with Muse by Meta)
+## Featured Prototypes
+- **[search-prototype-by-v0 (DevHub)](https://github.com/rsharma-git/search-prototype-by-v0):** A Multi-RAG Developer Portal Search UX Prototype (26+ Sources, `% match` Typeaheads, Cited AI Summaries & Contextual Follow-ups (Built with v0 by Vercel) • **[Live Demo](https://ai-devhub-search-convos.vercel.app/)**
+- **[portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0):** My interactive PM Portfolio & Case Studies (Built with v0 by Vercel) • **[Live Site](https://v0-rahulsharma.vercel.app)**
+- **[job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse):** Agentic job search & application tracker *(In Progress — Built with Muse by Meta)*
 
 ## Connect with me
-[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app) · `message.rsharma [at] gmail [dot] com`
