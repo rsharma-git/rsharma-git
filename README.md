@@ -17,4 +17,4 @@ I use GitHub to **share prototypes and small applications - experimenting with A
 - **[job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse):** Agentic job search & application tracker - ***In Progress*** (Built with Muse by Meta)
 
 ## Connect with me
-[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app) · `message.rsharma [at] gmail [dot] com`
+[LinkedIn](https://www.linkedin.com/in/rsharma-profile) · [Portfolio](https://v0-rahulsharma.vercel.app) · `message.rsharma@gmail.com`
