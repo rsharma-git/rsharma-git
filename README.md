@@ -9,7 +9,7 @@
 - 🚀 Favorite product: **YouTube Music**
 
 ## My Goal
-I use GitHub to **share prototypes and small applications - experimenting with AI-native Tools and learning in public****.
+I use GitHub to **share prototypes and small applications - experimenting with AI-native Tools and learning in public**.
 
 ## Featured Prototypes
 - **[search-prototype-by-v0 (DevHub)](https://github.com/rsharma-git/search-prototype-by-v0):** A Multi-RAG Developer Portal Search UX Prototype (26+ Sources, `% match` Typeaheads, Cited AI Summaries & Contextual Follow-ups (Built with v0 by Vercel) • **[Live Demo](https://ai-devhub-search-convos.vercel.app/)**
