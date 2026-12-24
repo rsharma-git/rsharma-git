@@ -12,7 +12,7 @@
 I use GitHub to **share prototypes and small applications - experimenting with AI-native Tools and learning in public**.
 
 ## Featured Prototypes
-- **[search-prototype-by-v0](https://github.com/rsharma-git/search-prototype-by-v0):** A Multi-RAG Developer Portal Search UX Prototype (26+ Sources, `% match` Typeaheads, Cited AI Summaries & Contextual Follow-ups - **[Live Demo](https://ai-devhub-search-convos.vercel.app/)** (Built with v0 by Vercel)
+- **[search-prototype-by-v0](https://github.com/rsharma-git/search-prototype-by-v0):** A Multi-RAG Developer Portal Search UX Prototype (26+ Sources, `% match` Typeaheads, Cited AI Summaries & Contextual Follow-ups) - **[Live Demo](https://ai-devhub-search-convos.vercel.app/)** (Built with v0 by Vercel)
 - **[portfolio-by-v0](https://github.com/rsharma-git/portfolio-by-v0):** My interactive PM Portfolio & Case Studies - **[Live Site](https://v0-rahulsharma.vercel.app)** (Built with v0 by Vercel)
 - **[job-mango-by-muse](https://github.com/rsharma-git/job-mango-by-muse):** Agentic job search & application tracker - ***In Progress*** (Built with Muse by Meta)
 
